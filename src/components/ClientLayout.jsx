@@ -8,7 +8,7 @@ import ChatBot from './ChatBot';
 
 export default function ClientLayout({ children }) {
   const pathname = usePathname();
-  const isDateBlockingRoute = pathname && pathname.includes('/date-blocking');
+  const isDateBlockingRoute = pathname && (pathname.includes('/date-blocking') || pathname.includes('/admin'));
   const showNavAndChat = !isDateBlockingRoute;
 
   return (

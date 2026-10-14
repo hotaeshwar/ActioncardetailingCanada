@@ -1,12 +1,7 @@
 "use client";
 
-import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import DateBlockingManager from '../../components/DateBlockingManager';
 
 export default function Page() {
-  const router = useRouter();
-  useEffect(() => {
-    router.replace('/date-blocking/');
-  }, [router]);
-  return null;
+  return <DateBlockingManager />;
 }
