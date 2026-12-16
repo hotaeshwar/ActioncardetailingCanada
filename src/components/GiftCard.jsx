@@ -495,10 +495,10 @@ const GiftCard = () => {
           >
             {/* Modal Header */}
             <div className="flex items-center justify-between p-6 border-b border-gray-200">
-              <h2 className="text-xl font-bold text-gray-900">Complete Payment</h2>
+              <h2 className="text-xl font-bold text-[#1393c4]">Complete Payment</h2>
               <button
                 onClick={closePaymentModal}
-                className="text-gray-400 hover:text-gray-600 transition-colors duration-200"
+                className="text-[#1393c4] hover:text-[#0f7ba3] transition-colors duration-200"
               >
                 <X className="w-6 h-6" />
               </button>
@@ -508,20 +508,20 @@ const GiftCard = () => {
             <div className="p-6 space-y-6">
               {/* Order Summary */}
               <div className="bg-sky-50 p-4 rounded-xl">
-                <h3 className="font-semibold text-sky-700 mb-3">Order Summary</h3>
+                <h3 className="font-semibold text-[#1393c4] mb-3">Order Summary</h3>
                 <div className="space-y-2">
                   <div className="flex justify-between text-sm">
-                    <span className="text-gray-600">Gift Card Amount:</span>
+                    <span className="text-[#1393c4]">Gift Card Amount:</span>
                     <span className="font-semibold">${selectedAmount}.00 CAD</span>
                   </div>
                   <div className="flex justify-between text-sm">
-                    <span className="text-gray-600">Quantity:</span>
+                    <span className="text-[#1393c4]">Quantity:</span>
                     <span className="font-semibold">{quantity}</span>
                   </div>
                   <div className="border-t border-sky-200 pt-2 mt-3">
                     <div className="flex justify-between">
-                      <span className="font-semibold text-gray-900">Total:</span>
-                      <span className="text-xl font-bold text-sky-600">${totalPrice}.00 CAD</span>
+                      <span className="font-semibold text-[#1393c4]">Total:</span>
+                      <span className="text-xl font-bold text-[#1393c4]">${totalPrice}.00 CAD</span>
                     </div>
                   </div>
                 </div>
@@ -550,12 +550,12 @@ const GiftCard = () => {
 
               {/* PayPal Payment Section */}
               <div className="space-y-4">
-                <h3 className="font-semibold text-gray-900">Payment Method</h3>
+                <h3 className="font-semibold text-[#1393c4]">Payment Method</h3>
                 
                 {!paypalLoaded ? (
                   <div className="flex items-center justify-center py-8">
-                    <Loader className="w-8 h-8 animate-spin text-sky-500" />
-                    <span className="ml-3 text-gray-600">Loading PayPal...</span>
+                    <Loader className="w-8 h-8 animate-spin text-[#1393c4]" />
+                    <span className="ml-3 text-[#1393c4]">Loading PayPal...</span>
                   </div>
                 ) : (
                   <div>
@@ -564,8 +564,8 @@ const GiftCard = () => {
                     
                     {isProcessing && (
                       <div className="flex items-center justify-center py-4">
-                        <Loader className="w-6 h-6 animate-spin text-sky-500" />
-                        <span className="ml-3 text-gray-600">Processing payment...</span>
+                        <Loader className="w-6 h-6 animate-spin text-[#1393c4]" />
+                        <span className="ml-3 text-[#1393c4]">Processing payment...</span>
                       </div>
                     )}
                   </div>
@@ -573,7 +573,7 @@ const GiftCard = () => {
               </div>
 
               {/* Security Notice */}
-              <div className="text-xs text-gray-500 text-center">
+              <div className="text-xs text-[#1393c4] text-center">
                 <p>🔒 Your payment is secured by PayPal's advanced encryption</p>
               </div>
             </div>

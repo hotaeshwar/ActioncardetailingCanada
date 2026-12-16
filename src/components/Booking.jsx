@@ -751,7 +751,7 @@ Passion for Detail
                     <Clock className="w-8 h-8 text-[#1393c4]" />
                   </div>
                   <h3 className="text-2xl font-bold text-[#1393c4] mb-3">Afternoon Booking Notice</h3>
-                  <p className="text-gray-700 text-base leading-relaxed mb-6">
+                  <p className="text-[#1393c4] text-base leading-relaxed mb-6">
                     Please note that for bookings scheduled at or after <span className="font-bold text-[#1393c4]">12:00 PM</span>, your vehicle will be ready for pickup the <span className="font-bold text-[#1393c4]">next day</span>.
                   </p>
                   <button
@@ -808,7 +808,7 @@ Passion for Detail
                         <span className="flex items-center"><Clock className="w-4 h-4 mr-1" />{addon.duration}</span>
                         <span className="font-semibold text-[#1393c4]">{addon.price}.00 CAD</span>
                       </div>
-                      {expandedDescriptions[addon.id] && <p className="text-sm text-gray-600 mt-2">{addon.description}</p>}
+                      {expandedDescriptions[addon.id] && <p className="text-sm text-[#1393c4] mt-2">{addon.description}</p>}
                       <button onClick={() => toggleDescription(addon.id)} className="text-sm text-[#1393c4] hover:underline mt-2">
                         {expandedDescriptions[addon.id] ? 'Show less' : 'Show more'}
                       </button>
@@ -976,7 +976,7 @@ Passion for Detail
                       </div>
                       {selectedAddOns.length > 0 && selectedAddOns.map((addon) => (
                         <div key={addon.id} className="flex justify-between items-center text-[#1393c4] text-sm pb-2">
-                          <span className="text-gray-600">+ {addon.name}</span>
+                          <span className="text-[#1393c4]">+ {addon.name}</span>
                           <span className="font-medium">{addon.price}.00 CAD</span>
                         </div>
                       ))}

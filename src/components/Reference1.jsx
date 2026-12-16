@@ -109,7 +109,7 @@ const Reference1 = () => {
                           size={24} 
                           className="mb-2 group-hover:scale-110 transition-transform duration-200"
                         />
-                        <span className="text-sm font-medium text-gray-700">
+                        <span className="text-sm font-medium text-[#1393c4]">
                           {option.label}
                         </span>
                       </button>
@@ -120,7 +120,7 @@ const Reference1 = () => {
                 {/* Close button */}
                 <button
                   onClick={() => setShowOptions(false)}
-                  className="absolute -top-2 -right-2 bg-gray-200 hover:bg-gray-300 rounded-full w-6 h-6 flex items-center justify-center text-gray-600 text-sm font-bold transition-colors duration-200"
+                  className="absolute -top-2 -right-2 bg-gray-200 hover:bg-gray-300 rounded-full w-6 h-6 flex items-center justify-center text-[#1393c4] text-sm font-bold transition-colors duration-200"
                   aria-label="Close options"
                 >
                   ×

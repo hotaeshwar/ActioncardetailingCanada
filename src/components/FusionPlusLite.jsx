@@ -284,7 +284,7 @@ const FusionPlusLite = () => {
             <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 sm:mb-8 text-[#1393c4] leading-tight">
               12 Months Durability
             </h3>
-            <p className="text-xl sm:text-2xl md:text-3xl text-gray-700 max-w-4xl mx-auto leading-relaxed font-light">
+            <p className="text-xl sm:text-2xl md:text-3xl text-[#1393c4] max-w-4xl mx-auto leading-relaxed font-light">
               With up to 12 months of reliable protection, Fusion Plus Lite ensures your surfaces 
               stay cleaner and more protected with superior hydrophobic and anti-graffiti properties.
             </p>

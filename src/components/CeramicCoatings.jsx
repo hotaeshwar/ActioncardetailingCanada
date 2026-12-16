@@ -677,7 +677,7 @@ const CeramicCoatings = ({ setCurrentView }) => {
           loop
           playsInline
           webkit-playsinline="true"
-          preload="auto"
+          preload="metadata"
           controls={false}
         >
           <source src={ceramicCoatingVideo} type="video/mp4" />

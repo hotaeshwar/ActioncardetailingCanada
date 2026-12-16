@@ -184,7 +184,7 @@ const Modal = ({ isOpen, onClose, feature }) => {
             </div>
           </div>
 
-          <div className="text-gray-700 leading-relaxed text-lg mb-6">
+          <div className="text-[#1393c4] leading-relaxed text-lg mb-6">
             <p className="mb-4">{feature.fullDescription}</p>
           </div>
 

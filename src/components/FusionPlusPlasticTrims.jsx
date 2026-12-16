@@ -260,10 +260,10 @@ const FusionPlusPlasticTrims = () => {
 
           {/* Hydrophobic Benefits */}
           <div className={`bg-blue-50 border-2 border-blue-200 rounded-2xl p-8 sm:p-12 text-center mb-16 scroll-reveal-scale ${visibleElements.has('hydrophobic-benefits') ? 'visible' : ''}`} data-index="hydrophobic-benefits">
-            <h3 className="text-2xl sm:text-3xl font-bold mb-4 text-blue-700">
+            <h3 className="text-2xl sm:text-3xl font-bold mb-4 text-[#1393c4]">
               💧 110° Super Hydrophobic Effect
             </h3>
-            <p className="text-lg sm:text-xl text-blue-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Water beads up and rolls off plastic and trim surfaces, keeping them cleaner for longer periods. 
               Dirt and grime have difficulty adhering to the treated surfaces, making maintenance easier.
             </p>
@@ -274,7 +274,7 @@ const FusionPlusPlasticTrims = () => {
             <h3 className="text-3xl sm:text-4xl font-bold mb-4 text-[#1393c4]">
               1 Year Warranty
             </h3>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Your plastic and trim protection is backed by our comprehensive 1-year warranty, 
               ensuring lasting protection against UV damage, fading, and weathering.
             </p>

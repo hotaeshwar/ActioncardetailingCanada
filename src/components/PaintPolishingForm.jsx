@@ -720,7 +720,7 @@ Passion for Detail
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8">
           <h1 className="text-3xl md:text-4xl font-bold text-[#1393c4] mb-4">Paint Polishing Service Booking</h1>
-          <p className="text-gray-600 text-lg">Complete your paint polishing service booking below</p>
+          <p className="text-[#1393c4] text-lg">Complete your paint polishing service booking below</p>
         </div>
 
         {/* Vehicle Type Section */}
@@ -883,7 +883,7 @@ Passion for Detail
                     <Clock className="w-8 h-8 text-[#1393c4]" />
                   </div>
                   <h3 className="text-2xl font-bold text-[#1393c4] mb-3">Afternoon Booking Notice</h3>
-                  <p className="text-gray-700 text-base leading-relaxed mb-6">
+                  <p className="text-[#1393c4] text-base leading-relaxed mb-6">
                     Please note that for bookings scheduled at or after <span className="font-bold text-[#1393c4]">12:00 PM</span>, your vehicle will be ready for pickup the <span className="font-bold text-[#1393c4]">next day</span>.
                   </p>
                   <button
@@ -1153,7 +1153,7 @@ Passion for Detail
                         <>
                           {selectedAddOns.map((addon) => (
                             <div key={addon.id} className="flex justify-between items-center text-[#1393c4] text-sm pb-2">
-                              <span className="text-gray-600">+ {addon.name}</span>
+                              <span className="text-[#1393c4]">+ {addon.name}</span>
                               <span className="font-medium">{addon.price}.00 CAD</span>
                             </div>
                           ))}

@@ -9,3 +9,7 @@
 :root {
   --color-brand: #1393c4;
 }
+
+body {
+  color: #1393c4;
+}

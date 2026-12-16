@@ -129,7 +129,7 @@ const FusionPlusLanding = () => {
             </h2>
           </div>
           
-          <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed">
+          <div className="prose prose-lg max-w-none text-[#1393c4] leading-relaxed">
             <p className="text-lg sm:text-xl mb-6">
               Fusion plus Paint & PPF is a Permanent Ceramic Paint Coating that features a High Gloss finish, 
               unmatched Super Hydrophobic Effect, Scratch Resistance, Chemical Resistance, UV Resistance, 
@@ -166,7 +166,7 @@ const FusionPlusLanding = () => {
                 key={index}
                 className="bg-white border border-gray-200 rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow duration-300 hover:border-[#1393c4]"
               >
-                <p className="text-gray-800 font-medium leading-relaxed">
+                <p className="text-[#1393c4] font-medium leading-relaxed">
                   {feature}
                 </p>
               </div>
@@ -177,10 +177,10 @@ const FusionPlusLanding = () => {
         {/* Professional Application Notice */}
         <div className="mt-16 bg-gray-50 rounded-xl p-8 text-center">
           <div className="max-w-3xl mx-auto">
-            <h4 className="text-xl sm:text-2xl font-bold text-gray-800 mb-4">
+            <h4 className="text-xl sm:text-2xl font-bold text-[#1393c4] mb-4">
               Professional Application Required
             </h4>
-            <p className="text-gray-600 text-lg">
+            <p className="text-[#1393c4] text-lg">
               Fusion plus Paint & PPF can only be applied by our network of Approved Applicators, 
               ensuring the highest quality installation and optimal performance.
             </p>

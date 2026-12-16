@@ -113,7 +113,7 @@ const PerfectSolutionsCarousel = () => {
                 muted
                 loop
                 playsInline
-                preload="auto"
+                preload="metadata"
                 webkit-playsinline="true"
               >
                 <source src={videos[currentIndex].src} type="video/mp4" />

@@ -341,7 +341,7 @@ const FusionPlusUpholstery = () => {
             <h3 className="text-3xl sm:text-4xl font-bold mb-4 text-[#1393c4]">
               1 Year Warranty
             </h3>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Your upholstery protection is backed by our comprehensive 1-year warranty, 
               ensuring lasting spill and stain resistance with industry-leading 140° hydrophobic performance.
             </p>

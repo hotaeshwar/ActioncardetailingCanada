@@ -117,8 +117,8 @@ const BeforeAfterVideo = () => {
                 <div className="relative aspect-video w-full bg-slate-900 overflow-hidden shadow-inner group-hover:brightness-105 transition-all duration-300">
                   <video
                     className="w-full h-full object-cover"
-                    preload="auto"
-                    autoPlay
+                    preload="metadata"
+                    autoPlay={isVisible}
                     playsInline
                     muted
                     loop

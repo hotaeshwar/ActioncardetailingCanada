@@ -251,7 +251,7 @@ const FusionPlusWheelCaliper = () => {
             <h3 className="text-2xl sm:text-3xl font-bold mb-4 text-[#1393c4]">
               Specialized Application
             </h3>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Fusion plus Wheel & Caliper coating is specifically formulated for the unique demands of wheel and brake caliper surfaces, 
               providing superior protection against brake dust, road grime, and extreme temperatures.
             </p>
@@ -262,7 +262,7 @@ const FusionPlusWheelCaliper = () => {
             <h3 className="text-3xl sm:text-4xl font-bold mb-4 text-[#1393c4]">
               2 Years Warranty
             </h3>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Your wheels and calipers are protected with our comprehensive 2-year warranty, 
               ensuring long-lasting performance and peace of mind.
             </p>

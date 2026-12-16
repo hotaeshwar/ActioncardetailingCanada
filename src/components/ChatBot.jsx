@@ -393,7 +393,7 @@ This is an automated confirmation. Please do not reply to this email.
                 </svg>
               </div>
               <div className="bg-white rounded-lg rounded-tl-none p-3 shadow-sm border border-gray-200 flex-1">
-                <p className="text-sm text-blue-600">Hi there! 👋 Send us a message to learn more about our services.</p>
+                <p className="text-sm text-[#1393c4]">Hi there! 👋 Send us a message to learn more about our services.</p>
               </div>
             </div>
           </div>
@@ -403,7 +403,7 @@ This is an automated confirmation. Please do not reply to this email.
             <div className="space-y-4">
               {/* Name Field */}
               <div>
-                <label className="block text-sm font-medium text-blue-500 mb-2">
+                <label className="block text-sm font-medium text-[#1393c4] mb-2">
                   NAME
                 </label>
                 <input
@@ -429,7 +429,7 @@ This is an automated confirmation. Please do not reply to this email.
 
               {/* Email Field */}
               <div>
-                <label className="block text-sm font-medium text-blue-500 mb-2">
+                <label className="block text-sm font-medium text-[#1393c4] mb-2">
                   EMAIL
                 </label>
                 <input
@@ -455,7 +455,7 @@ This is an automated confirmation. Please do not reply to this email.
 
               {/* Mobile Field */}
               <div>
-                <label className="block text-sm font-medium text-blue-500 mb-2">
+                <label className="block text-sm font-medium text-[#1393c4] mb-2">
                   MOBILE NUMBER
                 </label>
                 <input
@@ -481,7 +481,7 @@ This is an automated confirmation. Please do not reply to this email.
 
               {/* Message Field */}
               <div>
-                <label className="block text-sm font-medium text-blue-500 mb-2">
+                <label className="block text-sm font-medium text-[#1393c4] mb-2">
                   MESSAGE
                 </label>
                 <textarea
@@ -518,9 +518,9 @@ This is an automated confirmation. Please do not reply to this email.
                     }`}
                     disabled={isSubmitting}
                   />
-                  <label className="text-xs text-blue-500 leading-relaxed">
+                  <label className="text-xs text-[#1393c4] leading-relaxed">
                     By checking this box, you agree to our{' '}
-                    <a href="#" className="text-blue-600 underline">Privacy Policy</a>
+                    <a href="#" className="text-[#1393c4] underline">Privacy Policy</a>
                     {' '}and consent to receive communications from us.
                   </label>
                 </div>
@@ -560,7 +560,7 @@ This is an automated confirmation. Please do not reply to this email.
               </button>
 
               {/* Debug info - remove in production */}
-              <div className="text-xs text-gray-400 text-center">
+              <div className="text-xs text-[#1393c4] text-center">
                 Using Web3Forms API
               </div>
             </div>

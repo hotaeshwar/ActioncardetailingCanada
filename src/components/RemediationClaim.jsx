@@ -822,7 +822,7 @@ Passion for Detail
                   <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 text-[#1393c4] group-hover:text-[#0f7ba3] transition-colors duration-300">
                     {service.name}
                   </h3>
-                  <p className="text-sm sm:text-base text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
+                  <p className="text-sm sm:text-base text-[#1393c4] leading-relaxed group-hover:text-[#0f7ba3] transition-colors duration-300">
                     {service.description}
                   </p>
                 </div>
@@ -841,7 +841,7 @@ Passion for Detail
               MPI Remediation Claims
             </h2>
             <div className="w-16 sm:w-20 md:w-24 h-1 bg-[#1393c4] mx-auto mb-6"></div>
-            <p className="text-lg sm:text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-4xl mx-auto leading-relaxed">
               We specialize in handling Manitoba Public Insurance remediation claims with expertise and professionalism. 
               Our certified technicians provide comprehensive solutions for all types of vehicle contamination and damage.
             </p>
@@ -853,7 +853,7 @@ Passion for Detail
                 <CheckCircle className="w-6 h-6 text-[#1393c4] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-semibold text-[#1393c4] mb-2">MPI Accredited Services</h3>
-                  <p className="text-gray-600">Fully certified and approved by Manitoba Public Insurance for all remediation work.</p>
+                  <p className="text-[#1393c4]">Fully certified and approved by Manitoba Public Insurance for all remediation work.</p>
                 </div>
               </div>
               
@@ -861,7 +861,7 @@ Passion for Detail
                 <CheckCircle className="w-6 h-6 text-[#1393c4] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-semibold text-[#1393c4] mb-2">ICAR Trained Technicians</h3>
-                  <p className="text-gray-600">Our team is trained to industry standards with the latest remediation techniques.</p>
+                  <p className="text-[#1393c4]">Our team is trained to industry standards with the latest remediation techniques.</p>
                 </div>
               </div>
               
@@ -869,7 +869,7 @@ Passion for Detail
                 <CheckCircle className="w-6 h-6 text-[#1393c4] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-semibold text-[#1393c4] mb-2">Comprehensive Solutions</h3>
-                  <p className="text-gray-600">From rodent damage to biohazard cleanup, we handle all types of remediation claims.</p>
+                  <p className="text-[#1393c4]">From rodent damage to biohazard cleanup, we handle all types of remediation claims.</p>
                 </div>
               </div>
               
@@ -877,7 +877,7 @@ Passion for Detail
                 <CheckCircle className="w-6 h-6 text-[#1393c4] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-semibold text-[#1393c4] mb-2">Fast Processing</h3>
-                  <p className="text-gray-600">Quick turnaround times to get your vehicle back on the road as soon as possible.</p>
+                  <p className="text-[#1393c4]">Quick turnaround times to get your vehicle back on the road as soon as possible.</p>
                 </div>
               </div>
             </div>

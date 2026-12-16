@@ -483,7 +483,7 @@ Passion for Detail
               <AlertCircle className="w-4 h-4 text-[#1393c4]" />
               <p className="text-sm font-semibold text-[#1393c4]">Weekend Availability</p>
             </div>
-            <p className="text-xs text-gray-600 text-center">
+            <p className="text-xs text-[#1393c4] text-center">
               • Sundays: Closed all day<br />
               • Saturdays: Open for morning bookings only (8 AM - 11:30 AM)
             </p>
@@ -624,13 +624,13 @@ Passion for Detail
                         {pkg.title}
                       </h3>
                       <span className={`font-semibold ${
-                        selectedPackage === pkg.id ? 'text-white' : 'text-gray-700'
+                        selectedPackage === pkg.id ? 'text-white' : 'text-[#1393c4]'
                       }`}>
                         {pkg.price}
                       </span>
                     </div>
                     <p className={`text-sm mb-2 ${
-                      selectedPackage === pkg.id ? 'text-blue-100' : 'text-gray-600'
+                      selectedPackage === pkg.id ? 'text-blue-100' : 'text-[#1393c4]'
                     }`}>
                       {pkg.description}
                     </p>
@@ -651,7 +651,7 @@ Passion for Detail
           <div className="text-center mb-4 sm:mb-6">
             <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1393c4] mb-2 sm:mb-4">3. PREFERRED DATE AND TIME</h2>
             <p className="text-[#1393c4] text-sm sm:text-base">Choose your preferred appointment time (optional).</p>
-            <p className="text-xs text-gray-500 mt-1">
+            <p className="text-xs text-[#1393c4] mt-1">
               • Weekdays: 8 AM - 5:30 PM<br />
               • Saturdays: 8 AM - 11:30 AM only<br />
               • Sundays: Closed
@@ -821,7 +821,7 @@ Passion for Detail
                 
                 {/* Clean Time Slots - No borders, no backgrounds, just text */}
                 <div className="text-center mb-2">
-                  <p className="text-sm text-gray-600">
+                  <p className="text-sm text-[#1393c4]">
                     Currently showing: <span className="font-semibold text-[#1393c4]">{timePeriod} Times</span>
                   </p>
                 </div>
@@ -840,7 +840,7 @@ Passion for Detail
                             ? 'text-gray-400 cursor-not-allowed line-through bg-gray-100'
                             : selectedTime === time
                             ? 'text-[#1393c4] font-bold underline bg-blue-50'
-                            : 'text-gray-700 hover:text-[#1393c4] hover:bg-gray-50'
+                            : 'text-[#1393c4] hover:text-[#0f7ba3] hover:bg-gray-50'
                           }
                         `}
                         title={isBlocked ? 'This time slot is blocked' : ''}
@@ -876,10 +876,10 @@ Passion for Detail
 
         {/* Additional Info */}
         <div className="mt-6 sm:mt-8 text-center">
-          <p className="text-gray-600 text-xs sm:text-sm mb-1 sm:mb-2">
+          <p className="text-[#1393c4] text-xs sm:text-sm mb-1 sm:mb-2">
             📞 Need immediate assistance? Call us at (204) 775-0005
           </p>
-          <p className="text-gray-500 text-xs">
+          <p className="text-[#1393c4] text-xs">
             * Required fields
           </p>
         </div>

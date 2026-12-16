@@ -267,7 +267,7 @@ const FusionPlusGlass = () => {
             <h3 className="text-3xl sm:text-4xl font-bold mb-4 text-[#1393c4]">
               2 Years Warranty
             </h3>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Your glass protection is backed by our comprehensive 2-year warranty, 
               ensuring crystal-clear visibility and long-lasting performance in all weather conditions.
             </p>

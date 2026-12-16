@@ -287,7 +287,7 @@ const FusionPlusPremium = () => {
             <h3 className="text-3xl sm:text-4xl font-bold mb-4 text-[#1393c4]">
               8 Years Warranty
             </h3>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg sm:text-xl text-[#1393c4] max-w-3xl mx-auto">
               Your premium investment is protected with our comprehensive 8-year warranty, 
               ensuring long-lasting 9H hardness performance and ultimate peace of mind.
             </p>

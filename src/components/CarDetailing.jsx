@@ -355,7 +355,7 @@ const CarDetailing = () => {
                 >
                   <FontAwesomeIcon 
                     icon={faTimes} 
-                    className="text-xl sm:text-2xl text-gray-400 hover:text-gray-600" 
+                    className="text-xl sm:text-2xl text-[#1393c4] hover:text-[#0f7ba3]" 
                   />
                 </button>
               </div>

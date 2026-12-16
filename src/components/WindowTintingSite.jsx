@@ -528,7 +528,7 @@ const WindowTintingSite = () => {
           loop
           playsInline
           webkit-playsinline="true"
-          preload="auto"
+          preload="metadata"
           controls={false}
         >
           <source src={windowTintVideo} type="video/mp4" />
