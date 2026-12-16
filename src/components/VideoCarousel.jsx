@@ -223,8 +223,8 @@ const CardSliderCarousel = () => {
             </>
           )}
 
-          {/* Cards Container */}
-          <div className="overflow-hidden rounded-xl">
+          {/* Media Container */}
+          <div className="overflow-hidden">
             <div 
               className="flex transition-transform duration-500 ease-in-out"
               style={{
@@ -237,14 +237,13 @@ const CardSliderCarousel = () => {
                   className="flex-shrink-0 px-2"
                   style={{ width: `${100 / cardsPerView}%` }}
                 >
-                  <div className="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group">
-                    {/* Media Container */}
+                  <div className="overflow-hidden">
                     <div className="relative aspect-[4/3] overflow-hidden">
                       {item.type === 'video' ? (
                         <video
                           ref={el => videoRefs.current[index] = el}
                           src={item.src}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          className="w-full h-full object-cover"
                           muted
                           loop
                           playsInline
@@ -254,7 +253,7 @@ const CardSliderCarousel = () => {
                         <img
                           src={item.src}
                           alt={`Car wash gallery image ${index + 1}`}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          className="w-full h-full object-cover"
                           loading="lazy"
                         />
                       )}

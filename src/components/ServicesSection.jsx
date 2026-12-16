@@ -118,7 +118,7 @@ const ServicesSection = () => {
       return (
         <video
           src={service.media}
-          className="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110 rounded-xl"
+          className="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover"
           autoPlay
           loop
           muted
@@ -131,7 +131,7 @@ const ServicesSection = () => {
         <img
           src={service.media}
           alt={service.title}
-          className="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110 rounded-xl"
+          className="w-full h-64 sm:h-72 lg:h-80 xl:h-96 object-cover"
           loading="lazy"
         />
       );
@@ -202,20 +202,13 @@ const ServicesSection = () => {
                       </p>
                     </div>
 
-                    {/* Media - VideoCarousel rendered directly */}
+                    {/* Media */}
                     <div className={`${
                       isEven 
                         ? 'order-2 lg:order-2' 
                         : 'order-2 lg:order-1'
                     }`}>
-                      {service.mediaType === 'carousel' ? (
-                        renderMedia(service)
-                      ) : (
-                        <div className="relative overflow-hidden rounded-xl shadow-2xl group">
-                          {renderMedia(service)}
-                          <div className="absolute inset-0 bg-gradient-to-t from-[#1393c4]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                        </div>
-                      )}
+                      {renderMedia(service)}
                     </div>
                   </div>
 
