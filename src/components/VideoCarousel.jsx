@@ -285,7 +285,7 @@ const CardSliderCarousel = () => {
           {/* Counter */}
           {mediaItems.length > cardsPerView && (
             <div className="text-center mt-4">
-              <span className="text-sm text-[#1393c4]">
+              <span className="text-sm text-[#1393c4]" style={{ color: '#1393c4' }}>
                 {currentSlide + 1} of {maxSlides + 1} • {mediaItems.length} total images
               </span>
             </div>
@@ -294,7 +294,7 @@ const CardSliderCarousel = () => {
 
         {/* Navigation Hint */}
         <div className="text-center mt-6">
-          <p className="text-[#1393c4] text-sm">
+          <p className="text-[#1393c4] text-sm" style={{ color: '#1393c4' }}>
             Use arrow keys to navigate • Space to pause/play
           </p>
         </div>
